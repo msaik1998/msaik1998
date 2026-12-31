@@ -1,48 +1,41 @@
-<img src="assets/banner.png" width="100%" height="300" alt="Banner" />
+<img src="assets/banner.png" width="100%" alt="Marvin Quillo Saik — Developer banner" />
 
-### ⚡ Profile Overview
+# Hi, I'm Marvin Quillo Saik 👋
 
-```javascript
-const overview = {
-  developer: "Marvin Quillo Saik",
-  tagline: "Crafting high-performance digital experiences with precision.",
-  focus: ["Fullstack", "Performance", "Optimization"],
-  motto: "Code is poetry, efficiency is the goal.",
-};
+**Full-stack developer · Philippines 🇵🇭**
 
-console.log(overview);
-```
+I build web and mobile applications with a focus on performance, clean interfaces, and practical developer experiences. I enjoy making reusable templates and turning ideas into applications that are easy to navigate and maintain.
 
----
+> Code is poetry, efficiency is the goal.
 
-### 🛠️ Tech Stack
+## 🚀 Selected public projects
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,materialui,nodejs,express,php,python,cpp,cs,mysql,sqlite,firebase,appwrite,git,github,vscode" />
+| Project | What it's about | Built with |
+| --- | --- | --- |
+| [Docs Template](https://github.com/msaik1998/docs-template) | Documentation website starter with MDX pages, search, navigation, syntax highlighting, and dark mode. | React, TypeScript, Vite, Tailwind CSS |
+| [Expo NativeWind Template](https://github.com/msaik1998/expo-nativewind-template) | Cross-platform mobile app starter with file-based routing and utility-first styling. | Expo, React Native, Expo Router, NativeWind |
+| [React Native Onboarding Screen](https://github.com/msaik1998/react-native-onboarding-screen) | Mobile onboarding screen example for exploring navigation and swipe interactions. | Expo, React Native, TypeScript |
+| [Organizational Portfolio Starter](https://github.com/msaik1998/activity-template) | A starting point for organization websites and reusable page layouts. | React, Vite, Tailwind CSS |
 
----
+[Explore my public repositories →](https://github.com/msaik1998?tab=repositories)
 
-### 📊 Performance Metrics
+## 🛠️ Tech stack
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=msaik1998&theme=github_dark" width="100%" />
+- **Web:** JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- **Mobile:** React Native, Expo
+- **Backend & data:** Node.js, Express, PHP, MySQL, SQLite, Firebase, Appwrite
+- **Tools & languages:** Git, GitHub, VS Code, Python, C++, C#
 
-<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,express,php,python,cpp,cs,mysql,sqlite,firebase,appwrite,git,github,vscode" alt="Technologies and development tools" />
 
-<div style="display: flex; align-items: center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=msaik1998&theme=github_dark" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=msaik1998&theme=github_dark&utcOffset=+8" width="49%" />
-</div>
+## 📊 GitHub activity
 
----
+<details>
+  <summary>View contribution statistics</summary>
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=msaik1998&amp;theme=github_dark" width="100%" alt="GitHub profile contribution summary" />
 
-### 🔥 Activity
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=msaik1998&amp;theme=github_dark" width="49%" alt="GitHub profile statistics" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=msaik1998&amp;theme=github_dark&amp;utcOffset=+8" width="49%" alt="Contribution time by hour" />
 
-<a href="https://github.com/msaik1998/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=msaik1998&theme=github_compact" alt="Activity Graph" />
-</a>
-
-<br/>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square&logo=github" alt="Status" />
-  <img src="https://img.shields.io/badge/Location-Philippines-blue?style=flat-square" alt="Location" />
-</p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=msaik1998&amp;theme=github_compact" width="100%" alt="GitHub contribution activity graph" />
+</details>
